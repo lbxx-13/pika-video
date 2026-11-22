@@ -1,0 +1,5 @@
+interface:
+  display_name: "Pika Video"
+  short_description: "Edit footage into polished cuts with captions and audio."
+  brand_color: "#D7F35B"
+  default_prompt: "Use $pika-video to edit this footage into a clear, polished video for the intended audience and platform."
